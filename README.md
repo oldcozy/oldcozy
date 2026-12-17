@@ -28,7 +28,7 @@
 
 | | 프로젝트 | 한 줄 소개 | 스택 |
 |---|---|---|---|
-| 🛍️ | **[Ruda](https://github.com/oldcozy/import-auto)** | 해외 직구 주문·배송을 한곳에서 관리하는 개인용 구매 도우미 (폰 홈 화면 앱) | Python · TypeScript · Docker |
+| 🛍️ | **[Ruda](https://github.com/oldcozy/import-auto)** | 해외 직구 주문·배송을 한곳에서 관리하는 개인용 구매 도우미 | Python · TypeScript · Docker |
 | ✍️ | **[Sseobom](https://github.com/oldcozy/blog-auto)** | 블로그 자동화 → 숏폼 생성 AI 자동화 | Python · TypeScript · Codex |
 | 💬 | **[My GPT](https://github.com/oldcozy/my-gpt)** | 맞춤 대화형 AI | Python · FastAPI · Codex |
 | 🖥️ | **Infra** <sub>🔒 private</sub> | 위 앱들이 함께 도는 집 서버 노트북의 배포(CI/CD)·감시·자동 복구 관제탑 | Shell · GitHub Actions · Grafana |
