@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm cozy
+# Hi, I'm cozy 👋
 
-**노트북 한 대로 운영하는 1인 개발자** · AI와 함께 기획부터 배포·운영까지
+**A solo developer running everything on one laptop** · From planning to deployment and operations, built with AI
 
-<sub>생활 속 귀찮은 일을 작은 앱으로 자동화하고, 집에서 직접 돌립니다.</sub>
+<sub>I automate everyday chores with small apps and self-host them at home.</sub>
 
 <br/>
 
@@ -19,6 +19,8 @@
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white)
+![뮤즈](https://img.shields.io/badge/AI_%EB%B9%84%EC%84%9C-%EB%AE%A4%EC%A6%88-7B3FE4?style=flat-square)
+![닷츠](https://img.shields.io/badge/AI_%EB%B9%84%EC%84%9C-%EB%8B%B7%EC%B8%A0-111111?style=flat-square)
 
 </div>
 
@@ -28,9 +30,9 @@
 
 | | 프로젝트 | 한 줄 소개 | 스택 |
 |---|---|---|---|
-| 🛍️ | **[Ruda](https://github.com/oldcozy/import-auto)** | 해외 직구 주문·배송을 한곳에서 관리하는 개인용 구매 도우미 | Python · TypeScript · Docker |
-| ✍️ | **[Sseobom](https://github.com/oldcozy/blog-auto)** | 블로그 자동화 → 숏폼 생성 AI 자동화 | Python · TypeScript · Codex |
-| 💬 | **[My GPT](https://github.com/oldcozy/my-gpt)** | 맞춤 대화형 AI | Python · FastAPI · Codex |
+| 🛍️ | **[Ruda](https://github.com/oldcozy/import-auto)** | 해외 직구 주문·배송을 한곳에서 관리하는 개인용 구매 도우미 (폰 홈 화면 앱) | Python · TypeScript · Docker |
+| ✍️ | **[Sseobom](https://github.com/oldcozy/blog-auto)** | 체험단 신청 → 숏폼 생성 → 카드뉴스까지, AI가 돕는 체험단 작업 자동화 | Python · TypeScript · Codex |
+| 💬 | **[My GPT](https://github.com/oldcozy/my-gpt)** | 사람마다 기억을 따로 쌓는, 휴대폰에서 쓰는 우리만의 대화 앱 | Python · FastAPI · Codex |
 | 🖥️ | **Infra** <sub>🔒 private</sub> | 위 앱들이 함께 도는 집 서버 노트북의 배포(CI/CD)·감시·자동 복구 관제탑 | Shell · GitHub Actions · Grafana |
 
 ## 🏗 How it runs — 노트북 한 대, 서버 비용 0원
