@@ -29,7 +29,7 @@
 | | 프로젝트 | 한 줄 소개 | 스택 |
 |---|---|---|---|
 | 🛍️ | **[Ruda](https://github.com/oldcozy/import-auto)** | 해외 직구 주문·배송을 한곳에서 관리하는 개인용 구매 도우미 (폰 홈 화면 앱) | Python · TypeScript · Docker |
-| ✍️ | **[Sseobom](https://github.com/oldcozy/blog-auto)** | 체험단 신청 → 블로그 후기 초안 → 카드뉴스까지, AI가 돕는 체험단 작업 자동화 | Python · TypeScript · Codex |
+| ✍️ | **[Sseobom](https://github.com/oldcozy/blog-auto)** | 체험단 신청 → 숏폼 생성 → 카드뉴스까지, AI가 돕는 체험단 작업 자동화 | Python · TypeScript · Codex |
 | 💬 | **[My GPT](https://github.com/oldcozy/my-gpt)** | 사람마다 기억을 따로 쌓는, 휴대폰에서 쓰는 우리만의 대화 앱 | Python · FastAPI · Codex |
 | 🖥️ | **Infra** <sub>🔒 private</sub> | 위 앱들이 함께 도는 집 서버 노트북의 배포(CI/CD)·감시·자동 복구 관제탑 | Shell · GitHub Actions · Grafana |
 
@@ -60,6 +60,7 @@ flowchart LR
 - **관제탑 세션 하나 + 클라우드 작업자 여럿**: 메인 세션이 표준·순서를 정하고, 코드 작업은 이슈 단위로 클라우드 세션에 맡깁니다.
 - **배정서가 곧 품질**: 할 일 · 하지 말 것 · 시험 기준 · 등급(핵심 → 강한 모델 / 일반 → 빠른 모델)을 먼저 적습니다.
 - **시험이 문지기**: PR마다 CI가 단위 시험(pytest) · 셸 시험 · 정적 검사(shellcheck · actionlint) · Playwright 가상 폰 화면 시험을 자동으로 돌리고, 모두 통과해야만 합칩니다.
+- **개인 AI 비서도 함께**: 뮤즈 · 닷츠를 개인 비서로 쓰고, 뮤즈는 Sseobom과 API로 이어 숏폼 영상에 목소리를 입힙니다.
 - **사람은 결정만**: 제품 취향과 규칙은 사람이, 시험·합치기·배포 확인은 자동으로.
 
 ## 📜 Certification
