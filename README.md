@@ -19,8 +19,6 @@
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white)
-![뮤즈](https://img.shields.io/badge/AI_%EB%B9%84%EC%84%9C-%EB%AE%A4%EC%A6%88-7B3FE4?style=flat-square)
-![닷츠](https://img.shields.io/badge/AI_%EB%B9%84%EC%84%9C-%EB%8B%B7%EC%B8%A0-111111?style=flat-square)
 
 </div>
 
