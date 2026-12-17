@@ -19,6 +19,8 @@
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white)
+![뮤즈](https://img.shields.io/badge/AI_%EB%B9%84%EC%84%9C-%EB%AE%A4%EC%A6%88-7B3FE4?style=flat-square)
+![닷츠](https://img.shields.io/badge/AI_%EB%B9%84%EC%84%9C-%EB%8B%B7%EC%B8%A0-111111?style=flat-square)
 
 </div>
 
@@ -60,7 +62,6 @@ flowchart LR
 - **관제탑 세션 하나 + 클라우드 작업자 여럿**: 메인 세션이 표준·순서를 정하고, 코드 작업은 이슈 단위로 클라우드 세션에 맡깁니다.
 - **배정서가 곧 품질**: 할 일 · 하지 말 것 · 시험 기준 · 등급(핵심 → 강한 모델 / 일반 → 빠른 모델)을 먼저 적습니다.
 - **시험이 문지기**: PR마다 CI가 단위 시험(pytest) · 셸 시험 · 정적 검사(shellcheck · actionlint) · Playwright 가상 폰 화면 시험을 자동으로 돌리고, 모두 통과해야만 합칩니다.
-- **개인 AI 비서도 함께**: 뮤즈 · 닷츠를 개인 비서로 쓰고, 뮤즈는 Sseobom과 API로 이어 숏폼 영상에 목소리를 입힙니다.
 - **사람은 결정만**: 제품 취향과 규칙은 사람이, 시험·합치기·배포 확인은 자동으로.
 
 ## 📜 Certification
