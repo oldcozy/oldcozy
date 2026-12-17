@@ -18,6 +18,7 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-000000?style=flat-square&logo=openai&logoColor=white)
 
 </div>
 
@@ -28,8 +29,8 @@
 | | 프로젝트 | 한 줄 소개 | 스택 |
 |---|---|---|---|
 | 🛍️ | **[루다](https://github.com/oldcozy/import-auto)** | 해외 직구 주문·배송을 한곳에서 관리하는 개인용 구매 도우미 (폰 홈 화면 앱) | Python · TypeScript · Docker |
-| ✍️ | **[써봄](https://github.com/oldcozy/blog-auto)** | 체험단 신청 → 블로그 후기 초안 → 카드뉴스까지, AI가 돕는 체험단 작업 자동화 | Python · TypeScript · AI |
-| 💬 | **[My GPT](https://github.com/oldcozy/my-gpt)** | 사람마다 기억을 따로 쌓는, 휴대폰에서 쓰는 우리만의 대화 앱 | Python · FastAPI |
+| ✍️ | **[써봄](https://github.com/oldcozy/blog-auto)** | 체험단 신청 → 블로그 후기 초안 → 카드뉴스까지, AI가 돕는 체험단 작업 자동화 | Python · TypeScript · Codex |
+| 💬 | **[My GPT](https://github.com/oldcozy/my-gpt)** | 사람마다 기억을 따로 쌓는, 휴대폰에서 쓰는 우리만의 대화 앱 | Python · FastAPI · Codex |
 | 🖥️ | **[infra](https://github.com/oldcozy/infra)** | 위 앱들이 함께 도는 집 서버 노트북의 배포(CI/CD)·감시·자동 복구 관제탑 | Shell · GitHub Actions · Grafana |
 
 ## 🏗 How it runs — 노트북 한 대, 서버 비용 0원
