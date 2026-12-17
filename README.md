@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm cozy 👋
+# Hi, I'm cozy
 
 **A solo developer running everything on one laptop** · From planning to deployment and operations, built with AI
 
@@ -28,14 +28,14 @@
 
 ## 🛠 Projects
 
-| | 프로젝트 | 한 줄 소개 | 스택 |
+| | Project | 한 줄 소개 | Stack |
 |---|---|---|---|
 | 🛍️ | **[Ruda](https://github.com/oldcozy/import-auto)** | 해외 직구 주문·배송을 한곳에서 관리하는 개인용 구매 도우미 (폰 홈 화면 앱) | Python · TypeScript · Docker |
 | ✍️ | **[Sseobom](https://github.com/oldcozy/blog-auto)** | 체험단 신청 → 숏폼 생성 → 카드뉴스까지, AI가 돕는 체험단 작업 자동화 | Python · TypeScript · Codex |
 | 💬 | **[My GPT](https://github.com/oldcozy/my-gpt)** | 사람마다 기억을 따로 쌓는, 휴대폰에서 쓰는 우리만의 대화 앱 | Python · FastAPI · Codex |
 | 🖥️ | **Infra** <sub>🔒 private</sub> | 위 앱들이 함께 도는 집 서버 노트북의 배포(CI/CD)·감시·자동 복구 관제탑 | Shell · GitHub Actions · Grafana |
 
-## 🏗 How it runs — 노트북 한 대, 서버 비용 0원
+## 🏗 How it runs 
 
 ```mermaid
 flowchart LR
@@ -52,7 +52,7 @@ flowchart LR
 - **감시**: OCI Always Free 서버에 Prometheus · Grafana · Blackbox · Alertmanager. 노트북 ↔ 감시 서버는 Tailscale로만.
 - **자동 복구**: watchdog이 앱·WSL 상태를 보고 컨테이너 재시작 → 필요하면 WSL 재시작. 진행 중인 작업이 있으면 기다립니다.
 
-## 🤖 How I build — AI와 일하는 방식
+## 🤖 How I build 
 
 ```
 요청 → 메인 세션이 배정서 작성 → GitHub 이슈 + 등급 라벨 → 클라우드 작업자(Claude Code)가 PR
