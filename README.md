@@ -73,5 +73,4 @@ flowchart LR
 
 ![Profile views](https://komarev.com/ghpvc/?username=oldcozy&style=flat-square&color=555555&label=Profile+views)
 
-<sub>☕ cozy · Made with Claude Code</sub>
 </div>
